@@ -1,18 +1,20 @@
-## Getting Started
+# CRUD de Produtos - Empresa A
+Cadastro de produtos com **Java**, **Swing** e **MySQL**, desenvolvido no curso Técnico em Desenvolvimento de Sistemas do SENAI.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+O sistema cadastra, lista, altera e exclui produtos (Código, descrição, preço e estoque),
+pelo Terminal (`MenuProdutos`) ou por uma janela (`TelaProdutos`).
 
-## Folder Structure
+## Tecnologias
+- Java (JDK 25) e Visual Studio Code
+- MySQL 9 e MySQL Workbench
+- MySQL Connector/J 26.10.0 (pasta `lib`)
 
-The workspace contains two folders by default, where:
+## Como Executar 
+1. No MySQL workbench, execute o script `SQL_empresa_a.sql`.
+2. Copie o arquivo `db.properties.exemplo`, renomeie a cópia para `db.properties` e coloque a senha do seu MySQL.
+3. Abra a pasta do projeto no VS Code.
+4. Execute `TesteConexao.java` para conferir a conexao e depois `TelaProdutos.java` ou `MenuProdutos.java`.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Autor
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Matheus de Carvalho Bueno - [github.com/matheus-c-bueno] ()

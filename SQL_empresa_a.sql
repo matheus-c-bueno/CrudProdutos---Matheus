@@ -1,3 +1,4 @@
+-- Banco de dados do CRUD de produtos da Empresa_A
 create database if not exists empresa_a;
 use empresa_a;
 
